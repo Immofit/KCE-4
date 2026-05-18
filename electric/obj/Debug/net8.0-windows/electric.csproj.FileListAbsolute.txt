@@ -1,0 +1,16 @@
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\electric.csproj.GenerateResource.cache
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\electric.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\electric.AssemblyInfoInputs.cache
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\electric.AssemblyInfo.cs
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\electric.csproj.CoreCompileInputs.cache
+C:\Users\Даниил\source\repos\electric\bin\Debug\net8.0-windows\electric.exe
+C:\Users\Даниил\source\repos\electric\bin\Debug\net8.0-windows\electric.deps.json
+C:\Users\Даниил\source\repos\electric\bin\Debug\net8.0-windows\electric.runtimeconfig.json
+C:\Users\Даниил\source\repos\electric\bin\Debug\net8.0-windows\electric.dll
+C:\Users\Даниил\source\repos\electric\bin\Debug\net8.0-windows\electric.pdb
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\electric.dll
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\refint\electric.dll
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\electric.pdb
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\electric.genruntimeconfig.cache
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\ref\electric.dll
+C:\Users\Даниил\source\repos\electric\obj\Debug\net8.0-windows\ElectricCircuitTask.ElectricCircuitForm.resources
